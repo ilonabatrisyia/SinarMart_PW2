@@ -17,31 +17,12 @@ Proyek Sumatif Akhir Semester (SAS) Ganjil 2026/2027 — Pemrograman Web 2 (XI R
    ```
 5. Buka `http://127.0.0.1:8000`.
 
-## Cara Mengubah Logo Kiri Atas
-- **Melalui Aplikasi (Direkomendasikan):** Login sebagai **Pemilik** (`pemilik`), buka menu **Pengguna & Logo** (atau klik ikon pensil di sebelah tulisan *Sinar Mart* di kiri atas), lalu unggah gambar logo baru (`PNG/JPG/SVG/WEBP`).
-- **Secara Manual:** Letakkan file gambar bernama `logo.png` ke folder `public/images/logo.png`.
-
 ## Akun Uji (Password semua akun: `password123`)
 | Peran | Nama | Username | Password |
 | :--- | :--- | :--- | :--- |
 | Pemilik | Ibu Sari | `pemilik` | `password123` |
 | Kasir | Rina | `rina.kasir` | `password123` |
 | Admin Gudang | Pak Budi | `gudang` | `password123` |
-
-## Matriks Peran & Fitur (Aturan Bisnis 10)
-| Fitur / Rute | Pemilik | Admin Gudang | Kasir |
-| :--- | :---: | :---: | :---: |
-| Dashboard Analitik / Operasional | ✅ | ✅ | ✅ |
-| Kelola Data Barang & Stok (`/barang`) | ✅ | ✅ | ❌ |
-| Catat Penerimaan Barang (`/penerimaan`) | ✅ | ✅ | ❌ |
-| Verifikasi Penerimaan Setujui/Tolak | ✅ | ❌ | ❌ |
-| Layar Kasir POS & Cetak Struk (`/pos`) | ✅ | ❌ | ✅ |
-| Status Transaksi & Audit Log (`/transaksi`) | ✅ | ❌ | ✅ |
-| Pengajuan Retur Barang (`/retur`) | ✅ | ❌ | ✅ |
-| Persetujuan Retur Barang | ✅ | ❌ | ❌ |
-| Buka / Tutup Shift & Laporan (`/shift`) | ✅ | ❌ | ✅ |
-| Pemasok (`/pemasok`) | ✅ | ✅ | ❌ |
-| Pengguna & Pengaturan Logo (`/pengguna`) | ✅ | ❌ | ❌ |
 
 ## Daftar 10 Kasus Uji (Tugas 5)
 1. **Login & Hash Password:** Login menggunakan `rina.kasir` / `password123` berhasil masuk ke Dashboard Kasir.
