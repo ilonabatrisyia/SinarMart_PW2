@@ -1,4 +1,4 @@
-# Aplikasi Kasir & Manajemen Stok — Toko Sinar Mart (Laravel PHP)
+# Toko Sinar Mart (Laravel PHP)
 
 Proyek Sumatif Akhir Semester (SAS) Ganjil 2026/2027 — Pemrograman Web 2 (XI RPL).
 
