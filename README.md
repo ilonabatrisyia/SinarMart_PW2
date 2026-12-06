@@ -1,6 +1,6 @@
 # Toko Sinar Mart (Laravel PHP)
 
-Proyek Sumatif Akhir Semester (SAS) Ganjil 2026/2027 — Pemrograman Web 2 (XI RPL).
+Proyek Sumatif Akhir Semester (SAS) Ganjil 2026/2027, Pemrograman Web 2 (XI RPL).
 
 ## Cara Instalasi
 1. Buat project Laravel 11 baru (atau salin seluruh isi folder ini ke dalam project Laravel Anda):
