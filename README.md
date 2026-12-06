@@ -16,10 +16,3 @@ Proyek Sumatif Akhir Semester (SAS) Ganjil 2026/2027, Pemrograman Web 2 (XI RPL)
    php artisan serve
    ```
 5. Buka `http://127.0.0.1:8000`.
-
-## Akun Uji (Password semua akun: `password123`)
-| Peran | Nama | Username | Password |
-| :--- | :--- | :--- | :--- |
-| Pemilik | Ibu Sari | `pemilik` | `password123` |
-| Kasir | Rina | `rina.kasir` | `password123` |
-| Admin Gudang | Pak Budi | `gudang` | `password123` |
