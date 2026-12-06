@@ -23,15 +23,3 @@ Proyek Sumatif Akhir Semester (SAS) Ganjil 2026/2027, Pemrograman Web 2 (XI RPL)
 | Pemilik | Ibu Sari | `pemilik` | `password123` |
 | Kasir | Rina | `rina.kasir` | `password123` |
 | Admin Gudang | Pak Budi | `gudang` | `password123` |
-
-## Daftar 10 Kasus Uji (Tugas 5)
-1. **Login & Hash Password:** Login menggunakan `rina.kasir` / `password123` berhasil masuk ke Dashboard Kasir.
-2. **Pembatasan Hak Akses (Role):** Login sebagai `gudang` lalu mengakses `/pos` atau `/pengguna` ditolak (HTTP 403).
-3. **Validasi Harga Barang (Aturan 1):** `gudang` menginput harga jual < harga beli ditolak sistem; `pemilik` diizinkan.
-4. **Nonaktifkan Barang (Bukan Hapus):** Klik `Nonaktifkan` pada barang di `/barang`, barang berubah status `Nonaktif` dan tidak muncul di POS.
-5. **Penerimaan Menunggu Verifikasi:** `gudang` mencatat faktur baru (22 baik, 2 rusak) -> stok barang belum bertambah sebelum disetujui Pemilik.
-6. **Verifikasi Penerimaan oleh Pemilik:** `pemilik` klik `Setujui (+22)` -> stok bertambah tepat 22 (bukan 24), dan tercatat di `jejak_perubahan`.
-7. **Diskon Otomatis 5% & Tolak Tunai Kurang (Aturan 3 & 4):** Transaksi subtotal Rp119.000 otomatis diskon 5% (-Rp5.950) menjadi Rp113.050; bayar tunai Rp100.000 ditolak.
-8. **Deteksi Duplikat & Kunci Transaksi Lunas (Aturan 6):** Transaksi nominal sama berdekatan ditandai `diduga_duplikat`; tidak ada tombol hapus/ubah, hanya `Catat Alasan` ke Audit Log.
-9. **Retur Barang (Aturan 7):** Retur `RET-20261205-01` (≤ 2 hari); jika `layak_jual = false` dan disetujui Pemilik, stok tidak bertambah.
-10. **Tutup Shift & Selisih (Aturan 9):** Satu kasir hanya bisa membuka 1 shift aktif; setelah ditutup, shift `terkunci = true` dan selisih kas tercatat.
